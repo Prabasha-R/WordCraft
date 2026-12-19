@@ -49,7 +49,14 @@ WORD_BANK = {
 
 
 class WordWise:
- 
+    BG = "#F4F6FC"
+    NAVY = "#182544"
+    BLUE = "#536DFE"
+    TEXT = "#26334D"
+    MUTED = "#78849B"
+    WHITE = "#FFFFFF"
+    GREEN = "#16865B"
+    RED = "#C84C5A"
 
     def __init__(self, root):
         self.root = root
