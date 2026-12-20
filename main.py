@@ -83,15 +83,6 @@ class WordWise:
         for widget in self.root.winfo_children():
             widget.destroy()
 
-    def make_header(self):
-        header = tk.Frame(self.root, bg=self.NAVY, height=66)
-        header.pack(fill="x")
-        header.pack_propagate(False)
-        tk.Label(header, text="✦ WORDWISE", bg=self.NAVY, fg=self.WHITE,
-                 font=("Arial", 19, "bold")).pack(side="left", padx=28)
-        tk.Label(header, text="THINK  •  UNSCRAMBLE  •  LEARN",
-                 bg=self.NAVY, fg="#C9D3F5",
-                 font=("Arial", 9, "bold")).pack(side="right", padx=28)
 
     def panel(self, parent):
         return tk.Frame(parent, bg=self.WHITE, highlightbackground="#E2E7F1",
